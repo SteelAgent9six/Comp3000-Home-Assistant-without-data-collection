@@ -1,0 +1,65 @@
+{
+    "Chaser": {
+        "checkpoints": [
+            {
+                "steps": 18923975,
+                "file_path": "results\\sprint2test2\\Chaser\\Chaser-18923975.onnx",
+                "reward": null,
+                "creation_time": 1772907178.9100397,
+                "auxillary_file_paths": [
+                    "results\\sprint2test2\\Chaser\\Chaser-18923975.pt"
+                ]
+            },
+            {
+                "steps": 18999955,
+                "file_path": "results\\sprint2test2\\Chaser\\Chaser-18999955.onnx",
+                "reward": null,
+                "creation_time": 1772907324.3873165,
+                "auxillary_file_paths": [
+                    "results\\sprint2test2\\Chaser\\Chaser-18999955.pt"
+                ]
+            },
+            {
+                "steps": 19499936,
+                "file_path": "results\\sprint2test2\\Chaser\\Chaser-19499936.onnx",
+                "reward": null,
+                "creation_time": 1772907732.932608,
+                "auxillary_file_paths": [
+                    "results\\sprint2test2\\Chaser\\Chaser-19499936.pt"
+                ]
+            },
+            {
+                "steps": 19999999,
+                "file_path": "results\\sprint2test2\\Chaser\\Chaser-19999999.onnx",
+                "reward": null,
+                "creation_time": 1772908097.2140462,
+                "auxillary_file_paths": [
+                    "results\\sprint2test2\\Chaser\\Chaser-19999999.pt"
+                ]
+            },
+            {
+                "steps": 20299199,
+                "file_path": "results\\sprint2test2\\Chaser\\Chaser-20299199.onnx",
+                "reward": null,
+                "creation_time": 1772908379.776056,
+                "auxillary_file_paths": [
+                    "results\\sprint2test2\\Chaser\\Chaser-20299199.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 20299199,
+            "file_path": "results\\sprint2test2\\Chaser.onnx",
+            "reward": null,
+            "creation_time": 1772908379.776056,
+            "auxillary_file_paths": [
+                "results\\sprint2test2\\Chaser\\Chaser-20299199.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "Runner": {
+        "checkpoints": [
+            {
+                "steps": 22449,
+                "file_path": "results\\CL1\\Runner\\Runner-22449.onnx",
+                "reward": null,
+                "creation_time": 1772995848.512374,
+                "auxillary_file_paths": [
+                    "results\\CL1\\Runner\\Runner-22449.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 22449,
+            "file_path": "results\\CL1\\Runner.onnx",
+            "reward": null,
+            "creation_time": 1772995848.512374,
+            "auxillary_file_paths": [
+                "results\\CL1\\Runner\\Runner-22449.pt"
+            ]
+        }
+    },
+    "Chaser": {
+        "checkpoints": [
+            {
+                "steps": 22424,
+                "file_path": "results\\CL1\\Chaser\\Chaser-22424.onnx",
+                "reward": -3.4420001059770584,
+                "creation_time": 1772995848.569928,
+                "auxillary_file_paths": [
+                    "results\\CL1\\Chaser\\Chaser-22424.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 22424,
+            "file_path": "results\\CL1\\Chaser.onnx",
+            "reward": -3.4420001059770584,
+            "creation_time": 1772995848.569928,
+            "auxillary_file_paths": [
+                "results\\CL1\\Chaser\\Chaser-22424.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

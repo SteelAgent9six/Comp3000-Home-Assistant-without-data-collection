@@ -1,0 +1,29 @@
+{
+    "Chaser": {
+        "checkpoints": [
+            {
+                "steps": 67824,
+                "file_path": "results\\racetrack1\\Chaser\\Chaser-67824.onnx",
+                "reward": null,
+                "creation_time": 1772135829.9727507,
+                "auxillary_file_paths": [
+                    "results\\racetrack1\\Chaser\\Chaser-67824.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 67824,
+            "file_path": "results\\racetrack1\\Chaser.onnx",
+            "reward": null,
+            "creation_time": 1772135829.9727507,
+            "auxillary_file_paths": [
+                "results\\racetrack1\\Chaser\\Chaser-67824.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

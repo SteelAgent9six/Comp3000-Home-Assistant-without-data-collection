@@ -1,0 +1,69 @@
+{
+    "Chaser": {
+        "checkpoints": [
+            {
+                "steps": 499982,
+                "file_path": "results\\tag8\\Chaser\\Chaser-499982.onnx",
+                "reward": 9.291240176274663,
+                "creation_time": 1771332205.195079,
+                "auxillary_file_paths": [
+                    "results\\tag8\\Chaser\\Chaser-499982.pt"
+                ]
+            },
+            {
+                "steps": 644745,
+                "file_path": "results\\tag8\\Chaser\\Chaser-644745.onnx",
+                "reward": 8.879421040415764,
+                "creation_time": 1771332453.1609952,
+                "auxillary_file_paths": [
+                    "results\\tag8\\Chaser\\Chaser-644745.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 644745,
+            "file_path": "results\\tag8\\Chaser.onnx",
+            "reward": 8.879421040415764,
+            "creation_time": 1771332453.1609952,
+            "auxillary_file_paths": [
+                "results\\tag8\\Chaser\\Chaser-644745.pt"
+            ]
+        }
+    },
+    "Runner": {
+        "checkpoints": [
+            {
+                "steps": 499982,
+                "file_path": "results\\tag8\\Runner\\Runner-499982.onnx",
+                "reward": -9.72039259739575,
+                "creation_time": 1771332205.2547083,
+                "auxillary_file_paths": [
+                    "results\\tag8\\Runner\\Runner-499982.pt"
+                ]
+            },
+            {
+                "steps": 644745,
+                "file_path": "results\\tag8\\Runner\\Runner-644745.onnx",
+                "reward": -9.682343783655337,
+                "creation_time": 1771332453.206372,
+                "auxillary_file_paths": [
+                    "results\\tag8\\Runner\\Runner-644745.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 644745,
+            "file_path": "results\\tag8\\Runner.onnx",
+            "reward": -9.682343783655337,
+            "creation_time": 1771332453.206372,
+            "auxillary_file_paths": [
+                "results\\tag8\\Runner\\Runner-644745.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

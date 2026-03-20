@@ -1,0 +1,114 @@
+{
+    "Chaser": {
+        "checkpoints": [
+            {
+                "steps": 1499989,
+                "file_path": "results\\tag5\\Chaser\\Chaser-1499989.onnx",
+                "reward": 2.604501477442682,
+                "creation_time": 1771259539.3949559,
+                "auxillary_file_paths": [
+                    "results\\tag5\\Chaser\\Chaser-1499989.pt"
+                ]
+            },
+            {
+                "steps": 1999979,
+                "file_path": "results\\tag5\\Chaser\\Chaser-1999979.onnx",
+                "reward": null,
+                "creation_time": 1771259933.6967716,
+                "auxillary_file_paths": [
+                    "results\\tag5\\Chaser\\Chaser-1999979.pt"
+                ]
+            },
+            {
+                "steps": 2499994,
+                "file_path": "results\\tag5\\Chaser\\Chaser-2499994.onnx",
+                "reward": 2.618813721463084,
+                "creation_time": 1771260323.9219384,
+                "auxillary_file_paths": [
+                    "results\\tag5\\Chaser\\Chaser-2499994.pt"
+                ]
+            },
+            {
+                "steps": 2999994,
+                "file_path": "results\\tag5\\Chaser\\Chaser-2999994.onnx",
+                "reward": 2.8488655239343643,
+                "creation_time": 1771260800.7126467,
+                "auxillary_file_paths": [
+                    "results\\tag5\\Chaser\\Chaser-2999994.pt"
+                ]
+            },
+            {
+                "steps": 3477271,
+                "file_path": "results\\tag5\\Chaser\\Chaser-3477271.onnx",
+                "reward": null,
+                "creation_time": 1771261269.9070976,
+                "auxillary_file_paths": [
+                    "results\\tag5\\Chaser\\Chaser-3477271.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3477271,
+            "file_path": "results\\tag5\\Chaser.onnx",
+            "reward": null,
+            "creation_time": 1771261269.9070976,
+            "auxillary_file_paths": [
+                "results\\tag5\\Chaser\\Chaser-3477271.pt"
+            ]
+        }
+    },
+    "Runner": {
+        "checkpoints": [
+            {
+                "steps": 499949,
+                "file_path": "results\\tag5\\Runner\\Runner-499949.onnx",
+                "reward": -0.5593333169817924,
+                "creation_time": 1771259143.0661411,
+                "auxillary_file_paths": [
+                    "results\\tag5\\Runner\\Runner-499949.pt"
+                ]
+            },
+            {
+                "steps": 999961,
+                "file_path": "results\\tag5\\Runner\\Runner-999961.onnx",
+                "reward": null,
+                "creation_time": 1771259934.0784097,
+                "auxillary_file_paths": [
+                    "results\\tag5\\Runner\\Runner-999961.pt"
+                ]
+            },
+            {
+                "steps": 1499969,
+                "file_path": "results\\tag5\\Runner\\Runner-1499969.onnx",
+                "reward": -1.7139998376369476,
+                "creation_time": 1771260801.1087017,
+                "auxillary_file_paths": [
+                    "results\\tag5\\Runner\\Runner-1499969.pt"
+                ]
+            },
+            {
+                "steps": 1738352,
+                "file_path": "results\\tag5\\Runner\\Runner-1738352.onnx",
+                "reward": 3.5794002056121825,
+                "creation_time": 1771261269.9463408,
+                "auxillary_file_paths": [
+                    "results\\tag5\\Runner\\Runner-1738352.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1738352,
+            "file_path": "results\\tag5\\Runner.onnx",
+            "reward": 3.5794002056121825,
+            "creation_time": 1771261269.9463408,
+            "auxillary_file_paths": [
+                "results\\tag5\\Runner\\Runner-1738352.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

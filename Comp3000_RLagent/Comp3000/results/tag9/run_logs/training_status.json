@@ -1,0 +1,123 @@
+{
+    "Chaser": {
+        "checkpoints": [
+            {
+                "steps": 36746,
+                "file_path": "results\\tag9\\Chaser\\Chaser-36746.onnx",
+                "reward": null,
+                "creation_time": 1771339540.6100037,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Chaser\\Chaser-36746.pt"
+                ]
+            },
+            {
+                "steps": 100234,
+                "file_path": "results\\tag9\\Chaser\\Chaser-100234.onnx",
+                "reward": null,
+                "creation_time": 1771340187.2521894,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Chaser\\Chaser-100234.pt"
+                ]
+            },
+            {
+                "steps": 499969,
+                "file_path": "results\\tag9\\Chaser\\Chaser-499969.onnx",
+                "reward": 10.121303533762694,
+                "creation_time": 1771340850.9147046,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Chaser\\Chaser-499969.pt"
+                ]
+            },
+            {
+                "steps": 999996,
+                "file_path": "results\\tag9\\Chaser\\Chaser-999996.onnx",
+                "reward": 9.038158570726713,
+                "creation_time": 1771341409.694628,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Chaser\\Chaser-999996.pt"
+                ]
+            },
+            {
+                "steps": 1144289,
+                "file_path": "results\\tag9\\Chaser\\Chaser-1144289.onnx",
+                "reward": 7.389748191460967,
+                "creation_time": 1771341633.6166115,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Chaser\\Chaser-1144289.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1144289,
+            "file_path": "results\\tag9\\Chaser.onnx",
+            "reward": 7.389748191460967,
+            "creation_time": 1771341633.6166115,
+            "auxillary_file_paths": [
+                "results\\tag9\\Chaser\\Chaser-1144289.pt"
+            ]
+        }
+    },
+    "Runner": {
+        "checkpoints": [
+            {
+                "steps": 36746,
+                "file_path": "results\\tag9\\Runner\\Runner-36746.onnx",
+                "reward": null,
+                "creation_time": 1771339540.5426745,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Runner\\Runner-36746.pt"
+                ]
+            },
+            {
+                "steps": 100234,
+                "file_path": "results\\tag9\\Runner\\Runner-100234.onnx",
+                "reward": null,
+                "creation_time": 1771340187.3100772,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Runner\\Runner-100234.pt"
+                ]
+            },
+            {
+                "steps": 499969,
+                "file_path": "results\\tag9\\Runner\\Runner-499969.onnx",
+                "reward": -6.177302193641663,
+                "creation_time": 1771340850.8341742,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Runner\\Runner-499969.pt"
+                ]
+            },
+            {
+                "steps": 999996,
+                "file_path": "results\\tag9\\Runner\\Runner-999996.onnx",
+                "reward": -3.1948240200678506,
+                "creation_time": 1771341409.6164718,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Runner\\Runner-999996.pt"
+                ]
+            },
+            {
+                "steps": 1144289,
+                "file_path": "results\\tag9\\Runner\\Runner-1144289.onnx",
+                "reward": 2.640256702899933,
+                "creation_time": 1771341633.54835,
+                "auxillary_file_paths": [
+                    "results\\tag9\\Runner\\Runner-1144289.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1144289,
+            "file_path": "results\\tag9\\Runner.onnx",
+            "reward": 2.640256702899933,
+            "creation_time": 1771341633.54835,
+            "auxillary_file_paths": [
+                "results\\tag9\\Runner\\Runner-1144289.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
