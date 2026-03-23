@@ -51,9 +51,11 @@
     <Analyzer Include="C:\Users\thoma\Documents\UniWork\Comp3000-Optimisation-Driven-Reinforcement-Learning-Agent\Comp3000_RLagent\Comp3000\Library\PackageCache\com.unity.dt.app-ui@8ac7e730dd5d\Runtime\MVVM\SourceGenerators\netstandard2.0\MVVMSourceGenerators.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\CheckpointSingle.cs" />
+    <Compile Include="Assets\Scripts\CarController.cs" />
     <Compile Include="Assets\Scripts\Chaser_Agent.cs" />
-    <Compile Include="Assets\Scripts\TrackManager.cs" />
     <Compile Include="Assets\Scripts\GUI_Agents.cs" />
+    <Compile Include="Assets\Scripts\TrackCheckpoints.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\Scripts\Runner_Agent.cs" />
     <Compile Include="Assets\Scripts\RaceCar.cs" />

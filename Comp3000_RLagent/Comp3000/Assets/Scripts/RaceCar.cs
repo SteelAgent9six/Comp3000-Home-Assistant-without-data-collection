@@ -5,216 +5,229 @@ using Unity.MLAgents.Actuators;
 
 public class RaceCar : Agent
 {
-    [Header("Track")]
-    public TrackManager track;
+    [Header("Track References")]
+    [SerializeField] private TrackCheckpoints trackCheckpoints;
 
     [Header("Movement")]
-    public float moveForce = 15f;
-    public float reverseForce = 10f;
-    public float turnTorque = 5f;
-    public float maxSpeed = 20f;
-    public float jumpForce = 5f;
+    [SerializeField] private float moveSpeed = 4f;
 
-    [Header("Environment")]
-    public LayerMask groundMask;
-    public LayerMask wallMask;
+    [Header("Raycast Settings")]
+    [SerializeField] private float rayLength = 15f;
+    [SerializeField] private LayerMask trackLayerMask;
+
+    [Header("Reward Settings")]
+    [SerializeField] private float timePenalty = -0.001f;
+    [SerializeField] private float wallCollisionPenalty = -0.5f;
+    [SerializeField] private float wrongCheckpointPenalty = -0.3f;
+    [SerializeField] private float checkpointReward = 1.0f;
+
+    [Header("Episode Limits")]
+    [SerializeField] private int maxSteps = 100000;
+    [SerializeField] private float maxEpisodeTime = 40f;
+    [SerializeField] private float stuckSpeedThreshold = 0.5f;
+    [SerializeField] private float stuckTimeThreshold = 2.5f;
 
     private Rigidbody rb;
 
-    private Vector3 startPos;
-    private Quaternion startRot;
+    private float episodeStartTime;
+    private int lastCheckpointPassed = -1;
+    private int stepCount;
+    private float stuckTimer = 0f;
 
-    private int currentCheckpoint = 0;
-    private float episodeTimer;
-    private bool grounded;
+    private Vector3 spawnPosition;
+    private Quaternion spawnRotation;
 
-    private float timeNearCheckpoint = 0f;
+    private float prevDistanceToNextCheckpoint = 0f;
 
     public override void Initialize()
     {
         rb = GetComponent<Rigidbody>();
-        startPos = transform.localPosition;
-        startRot = transform.localRotation;
+
+        spawnPosition = transform.position;
+        spawnRotation = transform.rotation;
+
+        if (trackCheckpoints != null)
+        {
+            trackCheckpoints.OnCorrectCheckpointPassed += OnCorrectCheckpoint;
+            trackCheckpoints.OnWrongCheckpointPassed += OnWrongCheckpoint;
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (trackCheckpoints != null)
+        {
+            trackCheckpoints.OnCorrectCheckpointPassed -= OnCorrectCheckpoint;
+            trackCheckpoints.OnWrongCheckpointPassed -= OnWrongCheckpoint;
+        }
+    }
+
+    private void OnCorrectCheckpoint(object sender, TrackCheckpoints.CheckpointEventArgs e)
+    {
+        if (e.carTransform != transform) return;
+
+        int checkpointNumber = e.checkpointIndex;
+
+        if (checkpointNumber == lastCheckpointPassed) return;
+
+        lastCheckpointPassed = checkpointNumber;
+
+        AddReward(checkpointReward);
+
+        stuckTimer = 0f;
+
+        Transform next = trackCheckpoints.GetNextCheckpoint(transform);
+        if (next != null)
+            prevDistanceToNextCheckpoint = Vector3.Distance(transform.position, next.position);
+    }
+
+    private void OnWrongCheckpoint(object sender, TrackCheckpoints.CheckpointEventArgs e)
+    {
+        if (e.carTransform != transform) return;
+
+        AddReward(wrongCheckpointPenalty);
     }
 
     public override void OnEpisodeBegin()
     {
+        transform.position = spawnPosition;
+        transform.rotation = spawnRotation;
+
         rb.linearVelocity = Vector3.zero;
         rb.angularVelocity = Vector3.zero;
 
-        transform.localPosition = startPos + new Vector3(
-            Random.Range(-1f, 1f),
-            0,
-            Random.Range(-1f, 1f)
-        );
+        trackCheckpoints.ResetCheckpoints();
 
-        transform.localRotation = startRot;
+        episodeStartTime = Time.time;
+        lastCheckpointPassed = -1;
+        stepCount = 0;
+        stuckTimer = 0f;
 
-        currentCheckpoint = 0;
-        episodeTimer = 0f;
-        timeNearCheckpoint = 0f;
+        Transform next = trackCheckpoints.GetNextCheckpoint(transform);
+        prevDistanceToNextCheckpoint = next != null
+            ? Vector3.Distance(transform.position, next.position)
+            : 0f;
     }
 
     public override void CollectObservations(VectorSensor sensor)
     {
-        Transform cp = track.GetCheckpoint(currentCheckpoint);
-        Vector3 toCheckpoint = cp.position - transform.position;
+        sensor.AddObservation(Mathf.Clamp01(rb.linearVelocity.magnitude / 10f));
+        sensor.AddObservation(rb.angularVelocity.y / 8f);
 
-        sensor.AddObservation(toCheckpoint.normalized);
-        sensor.AddObservation(toCheckpoint.magnitude / 30f);
+        Transform nextCheckpoint = trackCheckpoints.GetNextCheckpoint(transform);
+        if (nextCheckpoint != null)
+        {
+            Vector3 dir = nextCheckpoint.position - transform.position;
+            Vector3 dirNorm = dir.normalized;
 
-        Vector3 localVel = transform.InverseTransformDirection(rb.linearVelocity);
-        sensor.AddObservation(localVel / 10f);
+            sensor.AddObservation(dirNorm);
+            sensor.AddObservation(Mathf.Clamp01(dir.magnitude / 40f));
+            sensor.AddObservation(Vector3.Dot(transform.forward, dirNorm));
+            sensor.AddObservation(Vector3.Dot(transform.right, dirNorm));
+        }
+        else
+        {
+            sensor.AddObservation(Vector3.forward);
+            sensor.AddObservation(1f);
+            sensor.AddObservation(1f);
+            sensor.AddObservation(0f);
+        }
 
-        sensor.AddObservation(transform.forward);
-        sensor.AddObservation(grounded ? 1f : 0f);
+        AddRayObservation(sensor, transform.forward);
+        AddRayObservation(sensor, Quaternion.Euler(0, -35, 0) * transform.forward);
+        AddRayObservation(sensor, Quaternion.Euler(0, 35, 0) * transform.forward);
 
-        sensor.AddObservation(GetRayDistance(transform.forward, 5f));
-        sensor.AddObservation(GetRayDistance(-transform.right, 3f));
-        sensor.AddObservation(GetRayDistance(transform.right, 3f));
+        sensor.AddObservation(trackCheckpoints.GetProgressThroughLap(transform));
+        sensor.AddObservation((float)stepCount / maxSteps);
+
+        float elapsed = Time.time - episodeStartTime;
+        sensor.AddObservation(Mathf.Clamp01((maxEpisodeTime - elapsed) / maxEpisodeTime));
     }
 
-    float GetRayDistance(Vector3 dir, float maxDist)
+    private void AddRayObservation(VectorSensor sensor, Vector3 dir)
     {
-        if (Physics.Raycast(transform.position, dir, out RaycastHit hit, maxDist, wallMask))
-            return hit.distance / maxDist;
+        Vector3 origin = transform.position + Vector3.up * 0.3f;
 
-        return 1f;
+        if (Physics.Raycast(origin, dir, out RaycastHit hit, rayLength, trackLayerMask))
+        {
+            sensor.AddObservation(hit.distance / rayLength);
+            sensor.AddObservation(1f);
+        }
+        else
+        {
+            sensor.AddObservation(1f);
+            sensor.AddObservation(0f);
+        }
     }
 
     public override void OnActionReceived(ActionBuffers actions)
     {
-        grounded = Physics.CheckSphere(
-            transform.position + Vector3.down * 0.2f,
-            0.3f,
-            groundMask
-        );
+        stepCount++;
 
         int move = actions.DiscreteActions[0];
-        int jump = actions.DiscreteActions[1];
-        int turn = actions.DiscreteActions[2];
 
-        // TURN
-        float turnInput = 0f;
-        if (turn == 1) turnInput = -1f;
-        else if (turn == 2) turnInput = 1f;
-
-        rb.AddTorque(Vector3.up * turnInput * turnTorque, ForceMode.VelocityChange);
-
-        // MOVE
-        if (move == 1)
-            rb.AddForce(transform.forward * moveForce, ForceMode.Acceleration);
-        else if (move == 2)
-            rb.AddForce(-transform.forward * reverseForce, ForceMode.Acceleration);
-
-        // Clamp speed
-        Vector3 flatVel = new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z);
-        if (flatVel.magnitude > maxSpeed)
+        Vector3 dir = Vector3.zero;
+        switch (move)
         {
-            Vector3 limited = flatVel.normalized * maxSpeed;
-            rb.linearVelocity = new Vector3(limited.x, rb.linearVelocity.y, limited.z);
+            case 1: dir = Vector3.forward; break;
+            case 2: dir = Vector3.back; break;
+            case 3: dir = Vector3.right; break;
+            case 4: dir = Vector3.left; break;
         }
 
-        // Jump
-        if (jump == 1 && grounded)
-            rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
+        rb.linearVelocity = new Vector3(
+            dir.x * moveSpeed,
+            rb.linearVelocity.y,
+            dir.z * moveSpeed
+        );
 
-        // ===== REWARDS =====
-        RewardMovement();
-
-        AddReward(-0.0001f);
-
-        if (rb.linearVelocity.magnitude < 0.2f)
-            AddReward(-0.01f); // stronger anti-stuck
-
-        if (Physics.Raycast(transform.position, transform.forward, 1.5f, wallMask))
-            AddReward(-0.01f);
-
-        episodeTimer += Time.deltaTime;
-
-        if (episodeTimer > 30f)
-        {
-            AddReward(-1f);
-            EndEpisode();
-        }
-
-        if (StepCount > 3000)
-            EndEpisode();
+        ApplyRewardsAndTermination();
     }
 
-    void RewardMovement()
+    private void ApplyRewardsAndTermination()
     {
-        Transform cp = track.GetCheckpoint(currentCheckpoint);
-        Vector3 toCheckpoint = cp.position - transform.position;
+        AddReward(timePenalty);
 
-        float dist = toCheckpoint.magnitude;
-
-        // 🚫 STOP reward farming at checkpoint
-        if (dist < 1.5f)
+        Transform next = trackCheckpoints.GetNextCheckpoint(transform);
+        if (next != null)
         {
-            timeNearCheckpoint += Time.deltaTime;
+            float dist = Vector3.Distance(transform.position, next.position);
+            float delta = prevDistanceToNextCheckpoint - dist;
 
-            if (timeNearCheckpoint > 2f)
-                AddReward(-0.5f); // punish camping
+            AddReward(delta * 0.01f);
 
-            return;
+            prevDistanceToNextCheckpoint = dist;
+        }
+
+        float speed = rb.linearVelocity.magnitude;
+        if (speed < stuckSpeedThreshold)
+        {
+            stuckTimer += Time.fixedDeltaTime;
+            if (stuckTimer > stuckTimeThreshold)
+            {
+                AddReward(-1f);
+                EndEpisode();
+                return;
+            }
         }
         else
         {
-            timeNearCheckpoint = 0f;
+            stuckTimer = 0f;
         }
 
-        Vector3 dir = toCheckpoint.normalized;
-        Vector3 velocity = rb.linearVelocity;
-
-        if (velocity.magnitude > 0.1f)
+        float elapsed = Time.time - episodeStartTime;
+        if (stepCount >= maxSteps || elapsed >= maxEpisodeTime)
         {
-            Vector3 velDir = velocity.normalized;
-
-            float forwardProgress = Vector3.Dot(velDir, dir);
-            AddReward(forwardProgress * 0.01f);
-
-            float alignment = Vector3.Dot(transform.forward, dir);
-            AddReward(alignment * 0.005f);
-
-            float sideways = Vector3.Dot(velDir, transform.right);
-            AddReward(-Mathf.Abs(sideways) * 0.01f);
-        }
-    }
-
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.CompareTag("Checkpoint"))
-        {
-            Transform expected = track.GetCheckpoint(currentCheckpoint);
-
-            if (other.transform == expected)
-            {
-                AddReward(5f);
-
-                currentCheckpoint++;
-                timeNearCheckpoint = 0f;
-
-                if (currentCheckpoint >= track.TotalCheckpoints())
-                {
-                    AddReward(10f);
-                    EndEpisode();
-                }
-            }
-        }
-
-        if (other.CompareTag("Goal"))
-        {
-            AddReward(10f);
             EndEpisode();
         }
     }
 
     private void OnCollisionEnter(Collision collision)
     {
-        if (((1 << collision.gameObject.layer) & wallMask) != 0)
+        if (collision.gameObject.CompareTag("Wall"))
         {
-            AddReward(-0.5f);
+            AddReward(wallCollisionPenalty);
+            EndEpisode();
         }
     }
 }
