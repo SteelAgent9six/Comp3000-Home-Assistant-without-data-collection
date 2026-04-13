@@ -1,0 +1,68 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1776102238",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\thoma\\miniconda3\\envs\\mlagents\\Scripts\\mlagents-learn config/mlagents.yaml --run-id=MazeCurriculum --env=C:\\Users\\thoma\\Documents\\UniWork\\Comp3000-Optimisation-Driven-Reinforcement-Learning-Agent\\Comp3000_RLagent\\Comp3000\\Builds\\Comp3000.exe --num-envs=4 --force",
+        "mlagents_version": "1.2.0.dev0",
+        "mlagents_envs_version": "1.2.0.dev0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1776102371"
+    },
+    "total": 132.97238009999273,
+    "count": 1,
+    "self": 0.026683599993702956,
+    "children": {
+        "run_training.setup": {
+            "total": 0.41989820000890177,
+            "count": 1,
+            "self": 0.41989820000890177
+        },
+        "TrainerController.start_learning": {
+            "total": 132.52579829999013,
+            "count": 1,
+            "self": 0.0008593000093242154,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 10.380448999989312,
+                    "count": 1,
+                    "self": 10.380448999989312
+                },
+                "TrainerController.advance": {
+                    "total": 120.08631199999945,
+                    "count": 1,
+                    "self": 9.650000720284879e-05,
+                    "children": {
+                        "env_step": {
+                            "total": 120.08621549999225,
+                            "count": 1,
+                            "self": 120.08619059997727,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 2.4900014977902174e-05,
+                                    "count": 4,
+                                    "self": 2.4900014977902174e-05
+                                }
+                            }
+                        }
+                    }
+                },
+                "TrainerController._save_models": {
+                    "total": 2.05817799999204,
+                    "count": 1,
+                    "self": 0.0021201999916229397,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 2.056057800000417,
+                            "count": 1,
+                            "self": 2.056057800000417
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "maze_stage": {
+        "lesson_num": 0
+    },
+    "MazeExplorer": {
+        "checkpoints": [
+            {
+                "steps": 0,
+                "file_path": "results\\MazeCurriculum\\MazeExplorer\\MazeExplorer-0.onnx",
+                "reward": null,
+                "creation_time": 1776102371.3504114,
+                "auxillary_file_paths": [
+                    "results\\MazeCurriculum\\MazeExplorer\\MazeExplorer-0.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 0,
+            "file_path": "results\\MazeCurriculum\\MazeExplorer.onnx",
+            "reward": null,
+            "creation_time": 1776102371.3504114,
+            "auxillary_file_paths": [
+                "results\\MazeCurriculum\\MazeExplorer\\MazeExplorer-0.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

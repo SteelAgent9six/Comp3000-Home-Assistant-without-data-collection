@@ -59,6 +59,7 @@
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\Scripts\Runner_Agent.cs" />
     <Compile Include="Assets\Scripts\RaceCar.cs" />
+    <Compile Include="Assets\Scripts\MazeAgent.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

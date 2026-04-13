@@ -11,6 +11,8 @@ TagManager:
   - checkpoint
   - Wall
   - Track
+  - Goal
+  - Exit
   layers:
   - Default
   - TransparentFX
@@ -21,7 +23,7 @@ TagManager:
   - checkpoints
   - ground
   - Agents
-  - 
+  - Exit
   - 
   - 
   - 

@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &193899945460307364
+--- !u!1 &1330079463896714412
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,53 +8,52 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 3068906569373503647}
-  - component: {fileID: 6385430250767132793}
-  - component: {fileID: 6240810067708028884}
-  - component: {fileID: 5230140281202841707}
-  - component: {fileID: 1900575967165866714}
-  - component: {fileID: 6801517323355705759}
-  - component: {fileID: 2570908084571669461}
-  - component: {fileID: 6597715558495530271}
-  - component: {fileID: 8018779545618794005}
-  - component: {fileID: 941749518031345893}
+  - component: {fileID: 1334960993739072154}
+  - component: {fileID: 6141809923726155762}
+  - component: {fileID: 1897408077568804469}
+  - component: {fileID: 5532432934649947412}
+  - component: {fileID: 1731329934136055741}
+  - component: {fileID: 301551268667770131}
+  - component: {fileID: 6156522940170123794}
+  - component: {fileID: 3074268262304783529}
+  - component: {fileID: 1274289061247853995}
   m_Layer: 0
-  m_Name: chaser
-  m_TagString: Goal
+  m_Name: MazeExplorer
+  m_TagString: Chaser
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &3068906569373503647
+--- !u!4 &1334960993739072154
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
+  m_GameObject: {fileID: 1330079463896714412}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -32.5, y: 2.16, z: 27.4}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -54.5, y: 3.8, z: 53.1}
+  m_LocalScale: {x: 1.125, y: 1.125, z: 1.125}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6587454021211367831}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &6385430250767132793
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!33 &6141809923726155762
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
+  m_GameObject: {fileID: 1330079463896714412}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!23 &6240810067708028884
+--- !u!23 &1897408077568804469
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
+  m_GameObject: {fileID: 1330079463896714412}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -97,13 +96,13 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &5230140281202841707
+--- !u!65 &5532432934649947412
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
+  m_GameObject: {fileID: 1330079463896714412}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -118,13 +117,13 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!54 &1900575967165866714
+--- !u!54 &1731329934136055741
 Rigidbody:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
+  m_GameObject: {fileID: 1330079463896714412}
   serializedVersion: 5
   m_Mass: 1
   m_LinearDamping: 0
@@ -143,83 +142,46 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 80
+  m_Constraints: 32
   m_CollisionDetection: 0
---- !u!114 &6801517323355705759
+--- !u!114 &301551268667770131
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8ef2327f0d603b3419c1b523a682134d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  agentParameters:
-    maxStep: 0
-  hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
-  target: {fileID: 0}
-  moveSpeed: 5
-  jumpForce: 6
-  obstacleMask:
-    serializedVersion: 2
-    m_Bits: 0
---- !u!114 &2570908084571669461
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
+  m_GameObject: {fileID: 1330079463896714412}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 19
+    VectorObservationSize: 32
     NumStackedVectorObservations: 4
     m_ActionSpec:
       m_NumContinuousActions: 0
-      BranchSizes: 0500000002000000
-    VectorActionSize: 0500000002000000
+      BranchSizes: 0300000003000000
+    VectorActionSize: 0300000003000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 0
     hasUpgradedBrainParametersWithActionSpec: 1
   m_Model: {fileID: 0}
   m_InferenceDevice: 0
   m_BehaviorType: 0
-  m_BehaviorName: Chaser
+  m_BehaviorName: MazeExplorer
   TeamId: 0
   m_UseChildSensors: 1
   m_UseChildActuators: 1
   m_DeterministicInference: 0
   m_ObservableAttributeHandling: 0
---- !u!114 &6597715558495530271
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  DecisionPeriod: 1
-  DecisionStep: 0
-  TakeActionsBetweenDecisions: 1
---- !u!65 &8018779545618794005
+--- !u!65 &6156522940170123794
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
+  m_GameObject: {fileID: 1330079463896714412}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -234,13 +196,43 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.1, y: 1, z: 1.1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &941749518031345893
+--- !u!114 &3074268262304783529
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 193899945460307364}
+  m_GameObject: {fileID: 1330079463896714412}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32f1a1bed9aa0db47b0a958126f4b28c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MazeExplorer
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 5000
+  moveSpeed: 3
+  turnSpeed: 120
+  rayLength: 10
+  wallMask:
+    serializedVersion: 2
+    m_Bits: 8
+  rayCount: 12
+  timePenalty: -0.0005
+  wallPenalty: -0.05
+  exitReward: 5
+  visitReward: 0.02
+  revisitPenalty: -0.001
+  exitTransform: {fileID: 5317420706091750583}
+  cellSize: 1.5
+--- !u!114 &1274289061247853995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1330079463896714412}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6bb6b867a41448888c1cd4f99643ad71, type: 3}
@@ -308,9 +300,9 @@ GameObject:
   - component: {fileID: 7675870858518065282}
   - component: {fileID: 309318378510996799}
   - component: {fileID: 8261610251793917430}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Goal
-  m_TagString: Runner
+  m_TagString: Exit
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -324,7 +316,7 @@ Transform:
   m_GameObject: {fileID: 5275410466259275954}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 47.4, y: 2.0611992, z: 44.4}
+  m_LocalPosition: {x: 58.4, y: 2.0611992, z: -53.7}
   m_LocalScale: {x: 1, y: 12, z: 12}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -437,7 +429,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -15.7, y: 2, z: 37.2}
-  m_LocalScale: {x: 105, y: 0.099999994, z: 105}
+  m_LocalScale: {x: 120, y: 0.099999994, z: 120}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2447148254679189735}
@@ -550,7 +542,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2447148254679189735}
-  - {fileID: 3068906569373503647}
+  - {fileID: 1334960993739072154}
   - {fileID: 5317420706091750583}
   - {fileID: 1112297316620204864}
   m_Father: {fileID: 0}
@@ -565,11 +557,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 14a207cba8f61d943878ad6c45a4a712, type: 3}
       propertyPath: m_LocalScale.x
-      value: 4997.278
+      value: 6000
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 14a207cba8f61d943878ad6c45a4a712, type: 3}
       propertyPath: m_LocalScale.y
-      value: 4997.2773
+      value: -6000
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 14a207cba8f61d943878ad6c45a4a712, type: 3}
       propertyPath: m_LocalScale.z
@@ -620,8 +612,12 @@ PrefabInstance:
       value: Maze
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 14a207cba8f61d943878ad6c45a4a712, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 14a207cba8f61d943878ad6c45a4a712, type: 3}
       propertyPath: m_TagString
-      value: wall
+      value: Wall
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
