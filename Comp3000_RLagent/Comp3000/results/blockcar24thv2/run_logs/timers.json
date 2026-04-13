@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1774354604",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\thoma\\miniconda3\\envs\\mlagents\\Scripts\\mlagents-learn config/mlagents.yaml --run-id=blockcar24thv2 --resume",
+        "mlagents_version": "1.2.0.dev0",
+        "mlagents_envs_version": "1.2.0.dev0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1774354666"
+    },
+    "total": 62.11811190005392,
+    "count": 1,
+    "self": 0.00921189971268177,
+    "children": {
+        "run_training.setup": {
+            "total": 0.09674910013563931,
+            "count": 1,
+            "self": 0.09674910013563931
+        },
+        "TrainerController.start_learning": {
+            "total": 62.0121509002056,
+            "count": 1,
+            "self": 0.00011610030196607113,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 62.01201539998874,
+                    "count": 1,
+                    "self": 62.01201539998874
+                },
+                "TrainerController._save_models": {
+                    "total": 1.9399914890527725e-05,
+                    "count": 1,
+                    "self": 1.9399914890527725e-05
+                }
+            }
+        }
+    }
+}

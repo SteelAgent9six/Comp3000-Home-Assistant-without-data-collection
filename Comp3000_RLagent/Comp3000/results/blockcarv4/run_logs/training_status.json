@@ -1,0 +1,65 @@
+{
+    "RaceCar Behavior": {
+        "checkpoints": [
+            {
+                "steps": 499952,
+                "file_path": "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-499952.onnx",
+                "reward": null,
+                "creation_time": 1774284232.774266,
+                "auxillary_file_paths": [
+                    "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-499952.pt"
+                ]
+            },
+            {
+                "steps": 999984,
+                "file_path": "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-999984.onnx",
+                "reward": null,
+                "creation_time": 1774284633.0596313,
+                "auxillary_file_paths": [
+                    "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-999984.pt"
+                ]
+            },
+            {
+                "steps": 1499952,
+                "file_path": "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-1499952.onnx",
+                "reward": null,
+                "creation_time": 1774285035.5615742,
+                "auxillary_file_paths": [
+                    "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-1499952.pt"
+                ]
+            },
+            {
+                "steps": 1999984,
+                "file_path": "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-1999984.onnx",
+                "reward": 10.88210084165136,
+                "creation_time": 1774285435.5607202,
+                "auxillary_file_paths": [
+                    "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-1999984.pt"
+                ]
+            },
+            {
+                "steps": 2305728,
+                "file_path": "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-2305728.onnx",
+                "reward": 12.544310007296088,
+                "creation_time": 1774285744.4080567,
+                "auxillary_file_paths": [
+                    "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-2305728.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 2305728,
+            "file_path": "results\\blockcarv4\\RaceCar Behavior.onnx",
+            "reward": 12.544310007296088,
+            "creation_time": 1774285744.4080567,
+            "auxillary_file_paths": [
+                "results\\blockcarv4\\RaceCar Behavior\\RaceCar Behavior-2305728.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

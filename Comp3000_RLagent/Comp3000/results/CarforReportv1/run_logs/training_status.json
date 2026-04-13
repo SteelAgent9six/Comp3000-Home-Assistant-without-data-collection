@@ -1,0 +1,38 @@
+{
+    "RaceCar Behavior": {
+        "checkpoints": [
+            {
+                "steps": 103680,
+                "file_path": "results\\CarforReportv1\\RaceCar Behavior\\RaceCar Behavior-103680.onnx",
+                "reward": null,
+                "creation_time": 1775912988.7022364,
+                "auxillary_file_paths": [
+                    "results\\CarforReportv1\\RaceCar Behavior\\RaceCar Behavior-103680.pt"
+                ]
+            },
+            {
+                "steps": 434592,
+                "file_path": "results\\CarforReportv1\\RaceCar Behavior\\RaceCar Behavior-434592.onnx",
+                "reward": 12.874041242318022,
+                "creation_time": 1775913482.010999,
+                "auxillary_file_paths": [
+                    "results\\CarforReportv1\\RaceCar Behavior\\RaceCar Behavior-434592.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 434592,
+            "file_path": "results\\CarforReportv1\\RaceCar Behavior.onnx",
+            "reward": 12.874041242318022,
+            "creation_time": 1775913482.010999,
+            "auxillary_file_paths": [
+                "results\\CarforReportv1\\RaceCar Behavior\\RaceCar Behavior-434592.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

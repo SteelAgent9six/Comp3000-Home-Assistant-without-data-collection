@@ -1,0 +1,65 @@
+{
+    "RaceCar Behavior": {
+        "checkpoints": [
+            {
+                "steps": 2665728,
+                "file_path": "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-2665728.onnx",
+                "reward": null,
+                "creation_time": 1775918848.6250505,
+                "auxillary_file_paths": [
+                    "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-2665728.pt"
+                ]
+            },
+            {
+                "steps": 2806319,
+                "file_path": "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-2806319.onnx",
+                "reward": 62.686732202768326,
+                "creation_time": 1775921369.0067546,
+                "auxillary_file_paths": [
+                    "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-2806319.pt"
+                ]
+            },
+            {
+                "steps": 2999807,
+                "file_path": "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-2999807.onnx",
+                "reward": null,
+                "creation_time": 1775921571.7217543,
+                "auxillary_file_paths": [
+                    "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-2999807.pt"
+                ]
+            },
+            {
+                "steps": 3499887,
+                "file_path": "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-3499887.onnx",
+                "reward": null,
+                "creation_time": 1775922013.327672,
+                "auxillary_file_paths": [
+                    "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-3499887.pt"
+                ]
+            },
+            {
+                "steps": 3548783,
+                "file_path": "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-3548783.onnx",
+                "reward": null,
+                "creation_time": 1775922117.3809414,
+                "auxillary_file_paths": [
+                    "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-3548783.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3548783,
+            "file_path": "results\\CarforReportv5\\RaceCar Behavior.onnx",
+            "reward": null,
+            "creation_time": 1775922117.3809414,
+            "auxillary_file_paths": [
+                "results\\CarforReportv5\\RaceCar Behavior\\RaceCar Behavior-3548783.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

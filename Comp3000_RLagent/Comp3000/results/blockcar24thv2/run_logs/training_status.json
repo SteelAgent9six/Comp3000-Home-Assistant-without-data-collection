@@ -1,0 +1,47 @@
+{
+    "RaceCar Behavior": {
+        "checkpoints": [
+            {
+                "steps": 90432,
+                "file_path": "results\\blockcar24thv2\\RaceCar Behavior\\RaceCar Behavior-90432.onnx",
+                "reward": null,
+                "creation_time": 1774353525.3921428,
+                "auxillary_file_paths": [
+                    "results\\blockcar24thv2\\RaceCar Behavior\\RaceCar Behavior-90432.pt"
+                ]
+            },
+            {
+                "steps": 499744,
+                "file_path": "results\\blockcar24thv2\\RaceCar Behavior\\RaceCar Behavior-499744.onnx",
+                "reward": null,
+                "creation_time": 1774353833.0022664,
+                "auxillary_file_paths": [
+                    "results\\blockcar24thv2\\RaceCar Behavior\\RaceCar Behavior-499744.pt"
+                ]
+            },
+            {
+                "steps": 963648,
+                "file_path": "results\\blockcar24thv2\\RaceCar Behavior\\RaceCar Behavior-963648.onnx",
+                "reward": 18.02253855516513,
+                "creation_time": 1774354173.8888824,
+                "auxillary_file_paths": [
+                    "results\\blockcar24thv2\\RaceCar Behavior\\RaceCar Behavior-963648.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 963648,
+            "file_path": "results\\blockcar24thv2\\RaceCar Behavior.onnx",
+            "reward": 18.02253855516513,
+            "creation_time": 1774354173.8888824,
+            "auxillary_file_paths": [
+                "results\\blockcar24thv2\\RaceCar Behavior\\RaceCar Behavior-963648.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

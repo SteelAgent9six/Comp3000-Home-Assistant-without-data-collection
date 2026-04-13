@@ -1,0 +1,51 @@
+{
+    "Chaser": {
+        "checkpoints": [
+            {
+                "steps": 325004,
+                "file_path": "results\\TagForReportV1\\Chaser\\Chaser-325004.onnx",
+                "reward": null,
+                "creation_time": 1775833372.462117,
+                "auxillary_file_paths": [
+                    "results\\TagForReportV1\\Chaser\\Chaser-325004.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 325004,
+            "file_path": "results\\TagForReportV1\\Chaser.onnx",
+            "reward": null,
+            "creation_time": 1775833372.462117,
+            "auxillary_file_paths": [
+                "results\\TagForReportV1\\Chaser\\Chaser-325004.pt"
+            ]
+        }
+    },
+    "Runner": {
+        "checkpoints": [
+            {
+                "steps": 325004,
+                "file_path": "results\\TagForReportV1\\Runner\\Runner-325004.onnx",
+                "reward": null,
+                "creation_time": 1775833372.5091965,
+                "auxillary_file_paths": [
+                    "results\\TagForReportV1\\Runner\\Runner-325004.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 325004,
+            "file_path": "results\\TagForReportV1\\Runner.onnx",
+            "reward": null,
+            "creation_time": 1775833372.5091965,
+            "auxillary_file_paths": [
+                "results\\TagForReportV1\\Runner\\Runner-325004.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
