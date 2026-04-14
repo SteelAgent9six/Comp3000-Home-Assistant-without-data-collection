@@ -99,6 +99,6 @@ behaviors:
         strength: 0.02
         network_settings:
           hidden_units: 256
-    max_steps: 1000000
+    max_steps: 10000000
     time_horizon: 128
     summary_freq: 50000

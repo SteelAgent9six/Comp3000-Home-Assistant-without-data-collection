@@ -347,63 +347,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1124951791
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -759
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -66
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -480
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 180
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7556639768463153262, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_Name
-      value: Maze Stage 4 (7)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
 --- !u!1001 &1291191820
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -471,7 +414,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -621
+      value: -758.1
       objectReference: {fileID: 0}
     - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
       propertyPath: m_LocalPosition.y
@@ -479,7 +422,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -407
+      value: -478.1
       objectReference: {fileID: 0}
     - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
       propertyPath: m_LocalRotation.w
@@ -528,7 +471,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -623
+      value: -752.7
       objectReference: {fileID: 0}
     - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
       propertyPath: m_LocalPosition.y
@@ -536,7 +479,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -337
+      value: -265.5
       objectReference: {fileID: 0}
     - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
       propertyPath: m_LocalRotation.w
@@ -569,177 +512,6 @@ PrefabInstance:
     - target: {fileID: 7556639768463153262, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
       propertyPath: m_Name
       value: Maze Stage 4 (3)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
---- !u!1001 &1751587244
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -621
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -66
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -483
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 180
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7556639768463153262, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_Name
-      value: Maze Stage 4 (1)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
---- !u!1001 &1800007579
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -621
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -66
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -555
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 180
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7556639768463153262, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_Name
-      value: Maze Stage 4 (2)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
---- !u!1001 &1885573586
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -759
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -66
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -556
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 180
-      objectReference: {fileID: 0}
-    - target: {fileID: 6791561627350363416, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7556639768463153262, guid: 4f5238ab0f456cd4aa7098d4d85a6b39, type: 3}
-      propertyPath: m_Name
-      value: Maze Stage 4 (5)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -877,7 +649,7 @@ Transform:
   m_GameObject: {fileID: 2078210753}
   serializedVersion: 2
   m_LocalRotation: {x: 0.5, y: 0.5, z: -0.5, w: 0.5}
-  m_LocalPosition: {x: -94.2, y: 567.6, z: -107.9}
+  m_LocalPosition: {x: -157.8, y: 478.2, z: -41.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -892,9 +664,5 @@ SceneRoots:
   - {fileID: 1470010225}
   - {fileID: 1684286307}
   - {fileID: 1291191820}
-  - {fileID: 1751587244}
   - {fileID: 73856499}
-  - {fileID: 1124951791}
-  - {fileID: 1800007579}
-  - {fileID: 1885573586}
   - {fileID: 380637570}

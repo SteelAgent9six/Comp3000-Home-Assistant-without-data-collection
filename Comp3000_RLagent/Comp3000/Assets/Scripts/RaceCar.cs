@@ -55,6 +55,7 @@ public class RaceCar : Agent
         }
     }
 
+//checkpoint events:
     private void OnDestroy()
     {
         if (trackCheckpoints != null)
@@ -64,17 +65,6 @@ public class RaceCar : Agent
         }
     }
 
-    private void OnCorrectCheckpoint(object sender, TrackCheckpoints.CheckpointEventArgs e)
-    {
-        if (e.carTransform != transform) return;
-        if (e.checkpointIndex == lastCheckpointPassed) return;
-
-        lastCheckpointPassed = e.checkpointIndex;
-        AddReward(checkpointReward);
-        stuckTimer = 0f;
-
-        RefreshNextCheckpointDistance();
-    }
 
     private void OnWrongCheckpoint(object sender, TrackCheckpoints.CheckpointEventArgs e)
     {
@@ -100,6 +90,18 @@ public class RaceCar : Agent
         RefreshNextCheckpointDistance();
     }
 
+    private void OnCorrectCheckpoint(object sender, TrackCheckpoints.CheckpointEventArgs e)
+    {
+        if (e.carTransform != transform) return;
+        if (e.checkpointIndex == lastCheckpointPassed) return;
+
+        lastCheckpointPassed = e.checkpointIndex;
+        AddReward(checkpointReward);
+        stuckTimer = 0f;
+
+        RefreshNextCheckpointDistance();
+    }
+
     private void RefreshNextCheckpointDistance()
     {
         Transform next = trackCheckpoints.GetNextCheckpoint(transform);
@@ -107,7 +109,8 @@ public class RaceCar : Agent
             ? Vector3.Distance(transform.position, next.position)
             : 0f;
     }
-
+    
+//observations:
     public override void CollectObservations(VectorSensor sensor)
     {
         sensor.AddObservation(Mathf.Clamp01(rb.linearVelocity.magnitude / moveSpeed));
@@ -162,6 +165,7 @@ public class RaceCar : Agent
         }
     }
 
+//actions:
     public override void OnActionReceived(ActionBuffers actions)
     {
         stepCount++;
@@ -180,6 +184,7 @@ public class RaceCar : Agent
         ApplyRewardsAndTermination();
     }
 
+//rewards and termination:
     private void ApplyRewardsAndTermination()
     {
         AddReward(timePenalty);

@@ -1,0 +1,56 @@
+{
+    "MazeExplorer": {
+        "checkpoints": [
+            {
+                "steps": 499884,
+                "file_path": "results\\MazeExplorerv4\\MazeExplorer\\MazeExplorer-499884.onnx",
+                "reward": -15.437111053201887,
+                "creation_time": 1776168188.9531407,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv4\\MazeExplorer\\MazeExplorer-499884.pt"
+                ]
+            },
+            {
+                "steps": 999932,
+                "file_path": "results\\MazeExplorerv4\\MazeExplorer\\MazeExplorer-999932.onnx",
+                "reward": -15.97418018579483,
+                "creation_time": 1776168852.097838,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv4\\MazeExplorer\\MazeExplorer-999932.pt"
+                ]
+            },
+            {
+                "steps": 1000060,
+                "file_path": "results\\MazeExplorerv4\\MazeExplorer\\MazeExplorer-1000060.onnx",
+                "reward": -15.97418018579483,
+                "creation_time": 1776168852.1888645,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv4\\MazeExplorer\\MazeExplorer-1000060.pt"
+                ]
+            },
+            {
+                "steps": 1055212,
+                "file_path": "results\\MazeExplorerv4\\MazeExplorer\\MazeExplorer-1055212.onnx",
+                "reward": null,
+                "creation_time": 1776169105.1686816,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv4\\MazeExplorer\\MazeExplorer-1055212.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1055212,
+            "file_path": "results\\MazeExplorerv4\\MazeExplorer.onnx",
+            "reward": null,
+            "creation_time": 1776169105.1686816,
+            "auxillary_file_paths": [
+                "results\\MazeExplorerv4\\MazeExplorer\\MazeExplorer-1055212.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

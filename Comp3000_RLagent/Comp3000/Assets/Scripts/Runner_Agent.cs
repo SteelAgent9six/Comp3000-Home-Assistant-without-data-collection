@@ -50,6 +50,7 @@ public class Runner_Agent : Agent
         return Physics.CheckSphere(transform.position + Vector3.down * 0.1f, 0.25f, obstacleMask);
     }
 
+//observations:
     public override void CollectObservations(VectorSensor sensor)
     {
         Vector3 rel = (_chaser.localPosition - transform.localPosition) / 10f;
@@ -76,6 +77,7 @@ public class Runner_Agent : Agent
         sensor.AddObservation(isGrounded ? 1f : 0f);
     }
 
+//actions and rewards:
     public override void OnActionReceived(ActionBuffers actions)
     {
         int move = actions.DiscreteActions[0];
@@ -114,11 +116,7 @@ public class Runner_Agent : Agent
         rb.linearVelocity = new Vector3(dir.x * moveSpeed, rb.linearVelocity.y, dir.z * moveSpeed);
     }
 
-    private void TryJump()
-    {
-        rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
-    }
-
+//collision:
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Chaser"))

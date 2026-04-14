@@ -1,0 +1,68 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1776164376",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\thoma\\miniconda3\\envs\\mlagents\\Scripts\\mlagents-learn config/mlagents.yaml --run-id=MazeExplorerv1 --force",
+        "mlagents_version": "1.2.0.dev0",
+        "mlagents_envs_version": "1.2.0.dev0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1776164745"
+    },
+    "total": 369.32711059999974,
+    "count": 1,
+    "self": 0.012383199999476346,
+    "children": {
+        "run_training.setup": {
+            "total": 0.09841910000022835,
+            "count": 1,
+            "self": 0.09841910000022835
+        },
+        "TrainerController.start_learning": {
+            "total": 369.21630830000004,
+            "count": 1,
+            "self": 0.00015709999979662825,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 11.76683039999989,
+                    "count": 1,
+                    "self": 11.76683039999989
+                },
+                "TrainerController.advance": {
+                    "total": 357.3430973000004,
+                    "count": 1,
+                    "self": 2.2700000499753514e-05,
+                    "children": {
+                        "env_step": {
+                            "total": 357.3430745999999,
+                            "count": 1,
+                            "self": 357.3430662999999,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 8.299999990413198e-06,
+                                    "count": 1,
+                                    "self": 8.299999990413198e-06
+                                }
+                            }
+                        }
+                    }
+                },
+                "TrainerController._save_models": {
+                    "total": 0.10622349999994185,
+                    "count": 1,
+                    "self": 0.0017631000000619679,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.10446039999987988,
+                            "count": 1,
+                            "self": 0.10446039999987988
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

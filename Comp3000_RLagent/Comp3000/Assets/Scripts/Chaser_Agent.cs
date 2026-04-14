@@ -69,6 +69,7 @@ public class Chaser_Agent : Agent
             : 0f;
     }
 
+//observations:
     public override void CollectObservations(VectorSensor sensor)
     {
         if (target != null)
@@ -92,6 +93,7 @@ public class Chaser_Agent : Agent
         sensor.AddObservation(grounded ? 1f : 0f);
     }
 
+//reward and action handling:
     public override void OnActionReceived(ActionBuffers actions)
     {
 
@@ -135,6 +137,7 @@ public class Chaser_Agent : Agent
         prevDistance = dist;
     }
 
+//collision events:
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Runner"))

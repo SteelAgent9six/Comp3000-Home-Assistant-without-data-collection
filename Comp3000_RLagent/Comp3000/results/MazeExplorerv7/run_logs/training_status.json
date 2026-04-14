@@ -1,0 +1,65 @@
+{
+    "MazeExplorer": {
+        "checkpoints": [
+            {
+                "steps": 1575040,
+                "file_path": "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-1575040.onnx",
+                "reward": 18.593602428212762,
+                "creation_time": 1776176262.0550823,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-1575040.pt"
+                ]
+            },
+            {
+                "steps": 1888561,
+                "file_path": "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-1888561.onnx",
+                "reward": null,
+                "creation_time": 1776177213.1769757,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-1888561.pt"
+                ]
+            },
+            {
+                "steps": 1999889,
+                "file_path": "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-1999889.onnx",
+                "reward": -15.40550122782588,
+                "creation_time": 1776181160.8760061,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-1999889.pt"
+                ]
+            },
+            {
+                "steps": 2499983,
+                "file_path": "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-2499983.onnx",
+                "reward": 12.72744731605053,
+                "creation_time": 1776182554.33242,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-2499983.pt"
+                ]
+            },
+            {
+                "steps": 2935855,
+                "file_path": "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-2935855.onnx",
+                "reward": -0.5108525715768337,
+                "creation_time": 1776183830.359047,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-2935855.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 2935855,
+            "file_path": "results\\MazeExplorerv7\\MazeExplorer.onnx",
+            "reward": -0.5108525715768337,
+            "creation_time": 1776183830.359047,
+            "auxillary_file_paths": [
+                "results\\MazeExplorerv7\\MazeExplorer\\MazeExplorer-2935855.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

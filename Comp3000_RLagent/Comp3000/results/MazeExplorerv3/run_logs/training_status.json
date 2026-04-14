@@ -1,0 +1,38 @@
+{
+    "MazeExplorer": {
+        "checkpoints": [
+            {
+                "steps": 499948,
+                "file_path": "results\\MazeExplorerv3\\MazeExplorer\\MazeExplorer-499948.onnx",
+                "reward": -5.94933299223582,
+                "creation_time": 1776166478.230033,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv3\\MazeExplorer\\MazeExplorer-499948.pt"
+                ]
+            },
+            {
+                "steps": 500012,
+                "file_path": "results\\MazeExplorerv3\\MazeExplorer\\MazeExplorer-500012.onnx",
+                "reward": -5.94933299223582,
+                "creation_time": 1776166478.284296,
+                "auxillary_file_paths": [
+                    "results\\MazeExplorerv3\\MazeExplorer\\MazeExplorer-500012.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 500012,
+            "file_path": "results\\MazeExplorerv3\\MazeExplorer.onnx",
+            "reward": -5.94933299223582,
+            "creation_time": 1776166478.284296,
+            "auxillary_file_paths": [
+                "results\\MazeExplorerv3\\MazeExplorer\\MazeExplorer-500012.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
