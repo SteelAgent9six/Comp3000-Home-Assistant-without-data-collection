@@ -12,19 +12,19 @@ EditorBuildSettings:
     path: Assets/Scenes/Complex Maze.unity
     guid: 7fdc430a64e40e246911620d8efc4e6c
   - enabled: 1
-    path: Assets/Scenes/Stage1.unity
+    path: Assets/Scenes/Maze/Stage1.unity
     guid: 04e444a85a3049b45896a0e56e1e3c27
   - enabled: 1
-    path: Assets/Scenes/Stage2.unity
+    path: Assets/Scenes/Maze/Stage2.unity
     guid: dbb1c87c1792ff64db435fac0199cff7
   - enabled: 1
-    path: Assets/Scenes/Stage3.unity
+    path: Assets/Scenes/Maze/Stage3.unity
     guid: 8545e5e8a7bbc334981b3e549c8cf3f4
   - enabled: 1
-    path: Assets/Scenes/Stage4.unity
+    path: Assets/Scenes/Maze/Stage4.unity
     guid: 8a55eb78b991d2647bc7a59c50249e8c
   - enabled: 1
-    path: Assets/Scenes/Stage5.unity
+    path: Assets/Scenes/Maze/Stage5.unity
     guid: fb5326811741b994b92e112c1c8e7d43
   - enabled: 1
     path: Assets/Scenes/Stage6.unity

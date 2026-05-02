@@ -7,7 +7,6 @@ public class Runner_Agent : Agent
 {
     [SerializeField] private Transform _chaser;
     [SerializeField] private float moveSpeed = 3f;
-    [SerializeField] private float jumpForce = 6f;
     [SerializeField] private LayerMask obstacleMask;
 
     private Rigidbody rb;
