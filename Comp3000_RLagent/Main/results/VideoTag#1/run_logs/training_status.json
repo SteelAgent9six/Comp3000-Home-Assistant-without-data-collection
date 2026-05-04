@@ -1,0 +1,69 @@
+{
+    "Chaser": {
+        "checkpoints": [
+            {
+                "steps": 32243,
+                "file_path": "results\\VideoTag#1\\Chaser\\Chaser-32243.onnx",
+                "reward": null,
+                "creation_time": 1777851246.2913756,
+                "auxillary_file_paths": [
+                    "results\\VideoTag#1\\Chaser\\Chaser-32243.pt"
+                ]
+            },
+            {
+                "steps": 157429,
+                "file_path": "results\\VideoTag#1\\Chaser\\Chaser-157429.onnx",
+                "reward": 4.5346468190352125,
+                "creation_time": 1777851617.8701098,
+                "auxillary_file_paths": [
+                    "results\\VideoTag#1\\Chaser\\Chaser-157429.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 157429,
+            "file_path": "results\\VideoTag#1\\Chaser.onnx",
+            "reward": 4.5346468190352125,
+            "creation_time": 1777851617.8701098,
+            "auxillary_file_paths": [
+                "results\\VideoTag#1\\Chaser\\Chaser-157429.pt"
+            ]
+        }
+    },
+    "Runner": {
+        "checkpoints": [
+            {
+                "steps": 32243,
+                "file_path": "results\\VideoTag#1\\Runner\\Runner-32243.onnx",
+                "reward": null,
+                "creation_time": 1777851246.3618515,
+                "auxillary_file_paths": [
+                    "results\\VideoTag#1\\Runner\\Runner-32243.pt"
+                ]
+            },
+            {
+                "steps": 157429,
+                "file_path": "results\\VideoTag#1\\Runner\\Runner-157429.onnx",
+                "reward": -4.708328415950139,
+                "creation_time": 1777851617.942609,
+                "auxillary_file_paths": [
+                    "results\\VideoTag#1\\Runner\\Runner-157429.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 157429,
+            "file_path": "results\\VideoTag#1\\Runner.onnx",
+            "reward": -4.708328415950139,
+            "creation_time": 1777851617.942609,
+            "auxillary_file_paths": [
+                "results\\VideoTag#1\\Runner\\Runner-157429.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

@@ -39,7 +39,8 @@ public class Runner_Agent : Agent
         rb.linearVelocity = Vector3.zero;
         rb.angularVelocity = Vector3.zero;
 
-        startPos = transform.localPosition;
+        transform.localPosition = startPos;
+        
 
         previousDistance = Vector3.Distance(transform.localPosition, _chaser.localPosition);
     }
@@ -85,9 +86,6 @@ public class Runner_Agent : Agent
         isGrounded = CheckGrounded();
 
         MoveAgent(move);
-
-        if (jump == 1 && isGrounded)
-            TryJump();
 
         float currentDistance = Vector3.Distance(transform.localPosition, _chaser.localPosition);
         AddReward(currentDistance * 0.001f);

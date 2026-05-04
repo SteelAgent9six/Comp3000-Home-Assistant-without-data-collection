@@ -869,6 +869,10 @@ PrefabInstance:
       value: 70000
       objectReference: {fileID: 0}
     - target: {fileID: 8141136132003578268, guid: 1dca135e11f065142829846da7a0a041, type: 3}
+      propertyPath: moveSpeed
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8141136132003578268, guid: 1dca135e11f065142829846da7a0a041, type: 3}
       propertyPath: wall.m_Bits
       value: 8
       objectReference: {fileID: 0}

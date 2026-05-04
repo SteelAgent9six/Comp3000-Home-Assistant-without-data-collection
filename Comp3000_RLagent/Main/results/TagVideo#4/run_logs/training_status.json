@@ -1,0 +1,51 @@
+{
+    "Runner": {
+        "checkpoints": [
+            {
+                "steps": 162351,
+                "file_path": "results\\TagVideo#4\\Runner\\Runner-162351.onnx",
+                "reward": null,
+                "creation_time": 1777896177.6140804,
+                "auxillary_file_paths": [
+                    "results\\TagVideo#4\\Runner\\Runner-162351.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 162351,
+            "file_path": "results\\TagVideo#4\\Runner.onnx",
+            "reward": null,
+            "creation_time": 1777896177.6140804,
+            "auxillary_file_paths": [
+                "results\\TagVideo#4\\Runner\\Runner-162351.pt"
+            ]
+        }
+    },
+    "Chaser": {
+        "checkpoints": [
+            {
+                "steps": 162351,
+                "file_path": "results\\TagVideo#4\\Chaser\\Chaser-162351.onnx",
+                "reward": null,
+                "creation_time": 1777896177.700002,
+                "auxillary_file_paths": [
+                    "results\\TagVideo#4\\Chaser\\Chaser-162351.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 162351,
+            "file_path": "results\\TagVideo#4\\Chaser.onnx",
+            "reward": null,
+            "creation_time": 1777896177.700002,
+            "auxillary_file_paths": [
+                "results\\TagVideo#4\\Chaser\\Chaser-162351.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

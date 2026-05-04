@@ -914,7 +914,7 @@ MonoBehaviour:
   visitReward: 0.25
   revisitPenalty: -0.0005
   exitTransform: {fileID: 6685956896053967285}
-  cellSize: 4.5
+  cellSize: 6.75
 --- !u!114 &8563611325486556973
 MonoBehaviour:
   m_ObjectHideFlags: 0

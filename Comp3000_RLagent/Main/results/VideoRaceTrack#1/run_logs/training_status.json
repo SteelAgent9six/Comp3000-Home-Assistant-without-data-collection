@@ -1,0 +1,38 @@
+{
+    "RaceCar Behavior": {
+        "checkpoints": [
+            {
+                "steps": 499824,
+                "file_path": "results\\VideoRaceTrack#1\\RaceCar Behavior\\RaceCar Behavior-499824.onnx",
+                "reward": null,
+                "creation_time": 1777852304.265926,
+                "auxillary_file_paths": [
+                    "results\\VideoRaceTrack#1\\RaceCar Behavior\\RaceCar Behavior-499824.pt"
+                ]
+            },
+            {
+                "steps": 932472,
+                "file_path": "results\\VideoRaceTrack#1\\RaceCar Behavior\\RaceCar Behavior-932472.onnx",
+                "reward": null,
+                "creation_time": 1777852765.8227048,
+                "auxillary_file_paths": [
+                    "results\\VideoRaceTrack#1\\RaceCar Behavior\\RaceCar Behavior-932472.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 932472,
+            "file_path": "results\\VideoRaceTrack#1\\RaceCar Behavior.onnx",
+            "reward": null,
+            "creation_time": 1777852765.8227048,
+            "auxillary_file_paths": [
+                "results\\VideoRaceTrack#1\\RaceCar Behavior\\RaceCar Behavior-932472.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

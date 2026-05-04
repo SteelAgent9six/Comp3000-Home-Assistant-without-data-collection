@@ -1,0 +1,47 @@
+{
+    "MazeExplorer": {
+        "checkpoints": [
+            {
+                "steps": 499955,
+                "file_path": "results\\MazeVideo#4\\MazeExplorer\\MazeExplorer-499955.onnx",
+                "reward": 1.9997007995843887,
+                "creation_time": 1777902514.3017442,
+                "auxillary_file_paths": [
+                    "results\\MazeVideo#4\\MazeExplorer\\MazeExplorer-499955.pt"
+                ]
+            },
+            {
+                "steps": 999930,
+                "file_path": "results\\MazeVideo#4\\MazeExplorer\\MazeExplorer-999930.onnx",
+                "reward": null,
+                "creation_time": 1777903451.3885481,
+                "auxillary_file_paths": [
+                    "results\\MazeVideo#4\\MazeExplorer\\MazeExplorer-999930.pt"
+                ]
+            },
+            {
+                "steps": 1230985,
+                "file_path": "results\\MazeVideo#4\\MazeExplorer\\MazeExplorer-1230985.onnx",
+                "reward": -33.63499963283539,
+                "creation_time": 1777904256.2528307,
+                "auxillary_file_paths": [
+                    "results\\MazeVideo#4\\MazeExplorer\\MazeExplorer-1230985.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1230985,
+            "file_path": "results\\MazeVideo#4\\MazeExplorer.onnx",
+            "reward": -33.63499963283539,
+            "creation_time": 1777904256.2528307,
+            "auxillary_file_paths": [
+                "results\\MazeVideo#4\\MazeExplorer\\MazeExplorer-1230985.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
